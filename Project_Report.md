@@ -62,9 +62,9 @@ The experiment indicates a statistically significant increase in night orders. H
 
 ## 6. Deliverables
 
-- **SQL Analysis**
-- **Power BI Dashboard** 
-- **CFO Memo**
+- **SQL Analysis:** https://drive.google.com/file/d/17EqMiOiIEp360Renog_-7OmBcmwWkp4h/view?usp=sharing
+- **Power BI Dashboard:**  https://pbixtohtml.varnitsingh.com/d/et4id35xiy
+- **CFO Memo: ** https://docs.google.com/document/d/1jUj1-ctBStB9I4RT64tRlPWazrFkdGDFxKY_BJjeSho/edit?usp=sharing
 
 ## 7. Conclusion
 
